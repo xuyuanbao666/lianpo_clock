@@ -46,6 +46,10 @@ app/src/main/java/com/lianpo/clock/
 
 ## 安装运行
 
+**直接安装：** 从 [v1.8.3 发布页](https://github.com/xuyuanbao666/lianpo_clock/releases/tag/v1.8.3) 下载 APK（Android 8.0 及以上）。
+
+**从源码运行：**
+
 1. 克隆项目
 ```bash
 git clone https://github.com/xuyuanbao666/lianpo_clock.git
@@ -62,7 +66,7 @@ git clone https://github.com/xuyuanbao666/lianpo_clock.git
 - Android Studio Hedgehog 或更高版本
 - JDK 17
 - Android SDK 34
-- Kotlin 1.9.0
+- Kotlin 1.9.10
 
 ## 截图
 
